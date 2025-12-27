@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Porumb_Denisa_Lab5", "Porumb_Denisa_Lab5.csproj", "{3F4C9E0D-0AA6-47F6-86EA-F7C68485921C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskClasificationWebAPI", "..\RiskClasificationWebAPI\RiskClasificationWebAPI.csproj", "{BE477E9D-BB2A-49FE-90EF-C0E346E8BB09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F4C9E0D-0AA6-47F6-86EA-F7C68485921C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4C9E0D-0AA6-47F6-86EA-F7C68485921C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4C9E0D-0AA6-47F6-86EA-F7C68485921C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4C9E0D-0AA6-47F6-86EA-F7C68485921C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE477E9D-BB2A-49FE-90EF-C0E346E8BB09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE477E9D-BB2A-49FE-90EF-C0E346E8BB09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE477E9D-BB2A-49FE-90EF-C0E346E8BB09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE477E9D-BB2A-49FE-90EF-C0E346E8BB09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {11B1CF73-A5C4-4C54-914B-44D7A1A6E2B5}
+	EndGlobalSection
+EndGlobal

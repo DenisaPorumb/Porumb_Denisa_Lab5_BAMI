@@ -1,0 +1,24 @@
+﻿@model Porumb_Denisa_Lab5.Models.RiskPredictionViewModel
+
+<h2>Evaluarea Riscului (Web API)</h2>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Index" method="post">
+            <div class="form-group">
+                <label>Tip Inspecție</label>
+                <input asp-for="inspectionType" class="form-control" placeholder="ex: Routine - Unscheduled" />
+            </div>
+            <div class="form-group">
+                <label>Descriere Abatere</label>
+                <textarea asp-for="violationDescription" class="form-control" rows="3"></textarea>
+            </div>
+            <br />
+            <button type="submit" class="btn btn-primary">Verifică Risc</button>
+        </form>
+    </div>
+    
+    <div class="col-md-6">
+    <h3 style="color:red">Test Rezultat: @Model.predictedRisk</h3>
+</div>
+</div>
