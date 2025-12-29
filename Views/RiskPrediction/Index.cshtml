@@ -4,7 +4,7 @@
 <hr />
 <div class="row">
     <div class="col-md-6">
-        <form asp-action="Index" method="post">
+        <form action="/RiskPrediction/Index" method="post">
             <div class="form-group">
                 <label>Tip Inspecție</label>
                 <input asp-for="inspectionType" class="form-control" placeholder="ex: Routine - Unscheduled" />
@@ -19,6 +19,14 @@
     </div>
     
     <div class="col-md-6">
-    <h3 style="color:red">Test Rezultat: @Model.predictedRisk</h3>
-</div>
+        <h3 style="color:red">Test: @Model.predictedRisk</h3>
+
+        @if (!string.IsNullOrEmpty(Model.predictedRisk))
+        {
+            <div class="alert alert-info">
+                <h4>Rezultat Predicție:</h4>
+                <p><strong>@Model.predictedRisk</strong></p>
+            </div>
+        }
+    </div>
 </div>

@@ -18,17 +18,25 @@ namespace Porumb_Denisa_Lab5.Services
             // POST către /predict
             var response = await _httpClient.PostAsJsonAsync("/predict", input);
             response.EnsureSuccessStatusCode();
+
+            var options = new System.Text.Json.JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            };
+
             // Structura exactă a răspunsului depinde de API.
             // De obicei, Model Builder generează un JSON de forma:
             // { "Prediction": "Moderate Risk", ... }
-            var result = await response.Content.ReadFromJsonAsync<RiskApiResponse>();
-            return result?.predictedLabel ?? "Câmpul 'predictedLabel' nu a fost găsit în JSON"; ;
+
+            var result = await response.Content.ReadFromJsonAsync<RiskApiResponse>(options);
+            return result?.predictedLabel ?? result?.prediction ?? "Câmpul de predicție nu a fost găsit în JSON";
         }
 
         // clasă internă pentru maparea răspunsului
         private class RiskApiResponse
         {
-            public string predictedLabel { get; set; }
+            public string? predictedLabel { get; set; }
+            public string? prediction { get; set; }
         }
     }
 }

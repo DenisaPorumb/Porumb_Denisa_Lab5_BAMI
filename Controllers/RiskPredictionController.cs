@@ -26,25 +26,18 @@ namespace Porumb_Denisa_Lab5.Controllers
         [HttpPost]
         public async Task<IActionResult> Index(RiskPredictionViewModel model)
         {
-            if (!ModelState.IsValid)
-            {
-                return View(model);
-            }
+            if (!ModelState.IsValid) return View(model);
+
             var input = new RiskInput
             {
                 inspectionType = model.inspectionType,
                 violationDescription = model.violationDescription
             };
-            // apelăm Web API-ul
+
             var prediction = await _riskService.PredictRiskAsync(input);
-            if (string.IsNullOrEmpty(prediction))
-            {
-                model.predictedRisk = "API-ul a răspuns, dar rezultatul este gol (verifică literele mici/mari în Service!)";
-            }
-            else
-            {
-                model.predictedRisk = prediction;
-            }
+
+            model.predictedRisk = prediction;
+
             return View(model);
         }
     }
